@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Tic-Tac-Toe - Task 03</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <h1>Tic-Tac-Toe</h1>
+        <div class="controls">
+          <label class="mode-label">
+            Mode:
+            <select id="modeSelect">
+              <option value="pvp">Player vs Player</option>
+              <option value="pvc" selected>Player vs Computer</option>
+            </select>
+          </label>
+          <button id="restartBtn">Restart</button>
+        </div>
+      </header>
+
+      <section class="board-wrap">
+        <div id="status" class="status">Turn: <strong id="turn">X</strong></div>
+        <div
+          id="board"
+          class="board"
+          role="grid"
+          aria-label="Tic Tac Toe board"
+        ></div>
+      </section>
+
+      <aside class="sidebar">
+        <div class="score">
+          <h3>Score</h3>
+          <p>X: <span id="scoreX">0</span></p>
+          <p>O: <span id="scoreO">0</span></p>
+          <p>Draws: <span id="scoreDraw">0</span></p>
+        </div>
+        <div class="notes">
+          <h4>Notes</h4>
+          <ul>
+            <li>Click a cell to place your mark.</li>
+            <li>In PvC mode, you are <strong>X</strong> and go first.</li>
+          </ul>
+        </div>
+      </aside>
+
+      <footer>
+        <small>SkillCraft — Task 03</small>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
